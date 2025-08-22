@@ -1,11 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To Do List Project</title>
+  <meta charset="UTF-8">
+  <title>My Todo List</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+  <div class="container">
+    <h1>Todo List</h1>
+    <p>Create your activity now!</p>
+
+    <!-- Form Add Task -->
+    <form id="todoForm">
+      <input type="text" id="taskInput" placeholder="Add a task...">
+      <input type="date" id="dateInput">
+      <button type="submit">Add</button>
+    </form>
+
+    <!-- Filter -->
+    <div class="controls">
+      <div class="left-controls">
+        <label for="filter">Filter:</label>
+        <select id="filter">
+          <option value="all">All</option>
+          <option value="done">Done</option>
+          <option value="pending">Pending</option>
+        </select>
+      </div>
+
+      <div class="right-controls">
+        <button id="deleteAllBtn">Delete All</button>
+      </div>
+    </div>
+
+    <h3>~ Reminds Everythings ~</h3>
+
+    <!-- Todo Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Due Date</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="todoList"></tbody>
+    </table>
+  </div>
+
+  <script src="js/script.js"></script>
 </body>
 </html>
